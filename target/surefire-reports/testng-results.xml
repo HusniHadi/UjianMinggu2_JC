@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-29T12:51:29 WIB" name="Java Testing" finished-at="2025-11-29T12:51:40 WIB" duration-ms="11186">
+    <groups>
+    </groups>
+    <test started-at="2025-11-29T12:51:29 WIB" name="Basic Test" finished-at="2025-11-29T12:51:40 WIB" duration-ms="11186">
+      <class name="com.juaracoding.swaglabs.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.juaracoding.swaglabs.LoginTest@38c5cc4c]" started-at="2025-11-29T12:51:29 WIB" name="setUp" finished-at="2025-11-29T12:51:34 WIB" duration-ms="4742" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginFailedEmptyCredentials()[pri:0, instance:com.juaracoding.swaglabs.LoginTest@38c5cc4c]" started-at="2025-11-29T12:51:34 WIB" name="testLoginFailedEmptyCredentials" finished-at="2025-11-29T12:51:34 WIB" duration-ms="96" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginFailedEmptyCredentials -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.juaracoding.swaglabs.LoginTest@38c5cc4c]" started-at="2025-11-29T12:51:34 WIB" name="tearDown" finished-at="2025-11-29T12:51:34 WIB" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.juaracoding.swaglabs.LoginTest@38c5cc4c]" started-at="2025-11-29T12:51:34 WIB" name="setUp" finished-at="2025-11-29T12:51:40 WIB" duration-ms="5972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLoginFailedEmptyPassword()[pri:0, instance:com.juaracoding.swaglabs.LoginTest@38c5cc4c]" started-at="2025-11-29T12:51:40 WIB" name="testLoginFailedEmptyPassword" finished-at="2025-11-29T12:51:40 WIB" duration-ms="146" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginFailedEmptyPassword -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.juaracoding.swaglabs.LoginTest@38c5cc4c]" started-at="2025-11-29T12:51:40 WIB" name="tearDown" finished-at="2025-11-29T12:51:40 WIB" duration-ms="98" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.juaracoding.swaglabs.LoginTest -->
+    </test> <!-- Basic Test -->
+  </suite> <!-- Java Testing -->
+</testng-results>
